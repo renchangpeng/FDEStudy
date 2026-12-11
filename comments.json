@@ -1,0 +1,213 @@
+
+[
+  {
+    "id": 1,
+    "product_id": 1,
+    "rating": 5,
+    "content": "音质非常不错，低音效果很好，连接手机也很快，日常使用完全够了。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 2,
+    "product_id": 1,
+    "rating": 2,
+    "content": "用了几天就出现断连的问题，有时候还需要重新配对，体验不太好。",
+    "sentiment": "negative"
+  },
+  {
+    "id": 3,
+    "product_id": 1,
+    "rating": 4,
+    "content": "整体还不错，佩戴比较舒服，就是长时间使用耳朵会有一点不适。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 4,
+    "product_id": 2,
+    "rating": 3,
+    "content": "外观设计挺好看的，功能也比较齐全，但是这个价格感觉没有太大优势。",
+    "sentiment": "neutral"
+  },
+  {
+    "id": 5,
+    "product_id": 2,
+    "rating": 5,
+    "content": "性价比很高，做工比预期好很多，物流也很快，值得购买。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 6,
+    "product_id": 2,
+    "rating": 1,
+    "content": "收到商品发现外壳有明显划痕，联系客服处理也比较慢，非常失望。",
+    "sentiment": "negative"
+  },
+  {
+    "id": 7,
+    "product_id": 3,
+    "rating": 4,
+    "content": "运行速度很快，日常办公没有问题，偶尔打开多个应用会有一点卡顿。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 8,
+    "product_id": 3,
+    "rating": 5,
+    "content": "性能超出预期，屏幕显示效果也很好，整体使用体验非常满意。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 9,
+    "product_id": 3,
+    "rating": 2,
+    "content": "电池续航不太理想，正常使用一天都坚持不到，希望后续能够改善。",
+    "sentiment": "negative"
+  },
+  {
+    "id": 10,
+    "product_id": 3,
+    "rating": 3,
+    "content": "产品本身还可以，不过系统有些功能不太好找，需要适应一段时间。",
+    "sentiment": "neutral"
+  },
+  {
+    "id": 11,
+    "product_id": 4,
+    "rating": 5,
+    "content": "材质很扎实，安装也很简单，尺寸刚好合适，整体非常满意。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 12,
+    "product_id": 4,
+    "rating": 1,
+    "content": "商品和图片展示有差异，收到后发现做工比较粗糙，不推荐购买。",
+    "sentiment": "negative"
+  },
+  {
+    "id": 13,
+    "product_id": 5,
+    "rating": 4,
+    "content": "包装很完整，商品没有破损，使用效果不错，希望耐用性也能保持。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 14,
+    "product_id": 5,
+    "rating": 3,
+    "content": "功能基本符合描述，但是操作说明写得不够清楚，研究了半天才弄明白。",
+    "sentiment": "neutral"
+  },
+  {
+    "id": 15,
+    "product_id": 5,
+    "rating": 5,
+    "content": "已经使用一段时间了，质量稳定，没有出现问题，价格也比较合适。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 16,
+    "product_id": 5,
+    "rating": 2,
+    "content": "使用过程中出现过几次故障，重启之后才能恢复，希望厂家重视质量问题。",
+    "sentiment": "negative"
+  },
+  {
+    "id": 17,
+    "product_id": 6,
+    "rating": 5,
+    "content": "外观简洁大方，细节处理得很好，和家里的装修风格很搭。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 18,
+    "product_id": 6,
+    "rating": 4,
+    "content": "价格合理，功能也比较实用，就是配件稍微少了一些。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 19,
+    "product_id": 7,
+    "rating": 1,
+    "content": "刚使用就发现无法正常启动，申请售后后处理效率也很低。",
+    "sentiment": "negative"
+  },
+  {
+    "id": 20,
+    "product_id": 7,
+    "rating": 3,
+    "content": "商品质量中规中矩，没有特别惊艳的地方，满足基本使用需求。",
+    "sentiment": "neutral"
+  },
+  {
+    "id": 21,
+    "product_id": 7,
+    "rating": 5,
+    "content": "效果很好，操作简单，家里老人也能轻松使用，推荐购买。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 22,
+    "product_id": 8,
+    "rating": 2,
+    "content": "物流包装有些破损，商品边角也有磕碰，希望发货时能够加强保护。",
+    "sentiment": "negative"
+  },
+  {
+    "id": 23,
+    "product_id": 8,
+    "rating": 4,
+    "content": "整体质量不错，功能符合预期，如果价格再优惠一点就更好了。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 24,
+    "product_id": 9,
+    "rating": 5,
+    "content": "做工精细，使用起来很方便，细节设计比较人性化。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 25,
+    "product_id": 9,
+    "rating": 2,
+    "content": "续航能力太差了，充满电使用几个小时就没电了，不符合我的预期。",
+    "sentiment": "negative"
+  },
+  {
+    "id": 26,
+    "product_id": 9,
+    "rating": 3,
+    "content": "商品整体一般，功能可以正常使用，但没有宣传中说得那么好。",
+    "sentiment": "neutral"
+  },
+  {
+    "id": 27,
+    "product_id": 9,
+    "rating": 4,
+    "content": "外观和质感都不错，使用体验比较稳定，目前没有发现明显问题。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 28,
+    "product_id": 10,
+    "rating": 1,
+    "content": "收到后发现配件缺失，联系商家多次才得到回复，售后体验很差。",
+    "sentiment": "negative"
+  },
+  {
+    "id": 29,
+    "product_id": 10,
+    "rating": 5,
+    "content": "非常满意的一次购物，商品质量好，发货速度快，客服态度也很好。",
+    "sentiment": "positive"
+  },
+  {
+    "id": 30,
+    "product_id": 10,
+    "rating": 3,
+    "content": "整体表现还算可以，价格和质量基本匹配，没有明显优点也没有明显缺点。",
+    "sentiment": "neutral"
+  }
+]

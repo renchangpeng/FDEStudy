@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "智能蓝牙耳机 A",
+    "brand": "品牌A",
+    "price": 199,
+    "category": "数码",
+    "sales": 1200,
+    "stock": 300
+  },
+  {
+    "id": 2,
+    "name": "智能蓝牙耳机 B",
+    "brand": "品牌B",
+    "price": 159,
+    "category": "数码",
+    "sales": 900,
+    "stock": 500
+  },
+  {
+    "id": 3,
+    "name": "智能蓝牙耳机 C",
+    "brand": "品牌C",
+    "price": 129,
+    "category": "数码",
+    "sales": 888,
+    "stock": 440
+  },
+  {
+    "id": 4,
+    "name": "智能蓝牙耳机 D",
+    "brand": "品牌B",
+    "price": 139,
+    "category": "数码",
+    "sales": 1230,
+    "stock": 790
+  },
+  {
+    "id": 5,
+    "name": "智能蓝牙耳机 E",
+    "brand": "品牌A",
+    "price": 219,
+    "category": "数码",
+    "sales": 542,
+    "stock": 300
+  },
+  {
+    "id": 6,
+    "name": "智能蓝牙耳机 F",
+    "brand": "品牌C",
+    "price": 99,
+    "category": "数码",
+    "sales": 5000,
+    "stock": 999
+  },
+  {
+    "id": 7,
+    "name": "智能蓝牙耳机 G",
+    "brand": "品牌D",
+    "price": 69,
+    "category": "数码",
+    "sales": 1555,
+    "stock": 500
+  },
+  {
+    "id": 8,
+    "name": "智能蓝牙耳机 H",
+    "brand": "品牌D",
+    "price": 159,
+    "category": "数码",
+    "sales": 777,
+    "stock": 444
+  },
+  {
+    "id": 9,
+    "name": "智能蓝牙耳机 J",
+    "brand": "品牌A",
+    "price": 189,
+    "category": "数码",
+    "sales": 600,
+    "stock": 200
+  },
+  {
+    "id": 10,
+    "name": "智能蓝牙耳机 K",
+    "brand": "品牌A",
+    "price": 239,
+    "category": "数码",
+    "sales": 199,
+    "stock": 200
+  }
+]
