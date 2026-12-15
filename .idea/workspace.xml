@@ -4,41 +4,29 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4d06d9fb-147c-43d0-97e9-a86f8b20bb91" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/fdestudyproject.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.python-version" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/product.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/review.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/config/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/config/settings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/database.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/exceptions/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/exceptions/business.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/exceptions/handlers.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/models/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/models/product.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/repositories/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/repositories/product.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/schemas/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/schemas/review.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/schemas/user.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/services/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/services/product.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/utils/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/utils/logger.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/comments.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/products.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
+    <list default="true" id="4d06d9fb-147c-43d0-97e9-a86f8b20bb91" name="Changes" comment="init and study day1-8">
+      <change afterPath="$PROJECT_DIR$/app/clients/deepseek.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/schemas/review_analysis.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/services/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/services/review_analysis.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/tools/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/tools/product_tools.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_review_analysis.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/api/_init_.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/config/_init_.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/config/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/config/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/exceptions/_init_.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/review_analysis.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/models/_init_.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/config/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/repositories/_init_.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/exceptions/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/schemas/_init_.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/services/_init_.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/repositories/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/utils/_init_.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -62,61 +50,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.418361594693006E-17" />
-      <entry key="MS500" value="5.392386838589013E-4" />
-      <entry key="S2" value="0.3067571560439125" />
-      <entry key="S5" value="1.3989615620282625" />
-      <entry key="S10" value="2.812385260312198" />
-      <entry key="S30" value="6.056897933454209" />
-      <entry key="S60" value="8.418567210470009" />
-      <entry key="M2" value="11.317242728499693" />
-      <entry key="M5" value="19.913758247377956" />
-      <entry key="M10" value="33.36835940230993" />
-      <entry key="M15" value="45.9300495749472" />
-      <entry key="M30" value="79.50863628835312" />
-      <entry key="H1" value="130.19912488415406" />
-      <entry key="H2" value="205.9324270360197" />
-      <entry key="H4" value="305.67097843551534" />
-      <entry key="D1" value="670.510033590731" />
-      <entry key="W1" value="962.9216209319837" />
+      <entry key="MS100" value="4.457111246527478E-221" />
+      <entry key="MS500" value="8.507671424254691E-45" />
+      <entry key="S2" value="9.732315469036058E-12" />
+      <entry key="S5" value="4.614349439307602E-5" />
+      <entry key="S10" value="0.008899060060120046" />
+      <entry key="S30" value="0.3226030480711729" />
+      <entry key="S60" value="0.8302143435459255" />
+      <entry key="M2" value="1.9781509417623788" />
+      <entry key="M5" value="8.260511580918452" />
+      <entry key="M10" value="18.619117857539752" />
+      <entry key="M15" value="28.87198746239183" />
+      <entry key="M30" value="59.857869120319755" />
+      <entry key="H1" value="112.10742383608095" />
+      <entry key="H2" value="177.24903196962902" />
+      <entry key="H4" value="237.62569943877216" />
+      <entry key="D1" value="456.248659112578" />
+      <entry key="W1" value="1191.5633077522625" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000153649223336" />
-      <entry key="MS500" value="1.1089697808055123" />
-      <entry key="S2" value="1.5815970613072516" />
-      <entry key="S5" value="2.0360696960133478" />
-      <entry key="S10" value="2.7180039279058406" />
-      <entry key="S30" value="4.145080245222841" />
-      <entry key="S60" value="5.166269384704682" />
-      <entry key="M2" value="6.587821432887864" />
-      <entry key="M5" value="10.844010902818376" />
-      <entry key="M10" value="16.654470488196736" />
-      <entry key="M15" value="21.383445108434397" />
-      <entry key="M30" value="32.336958550332895" />
-      <entry key="H1" value="47.94441013783043" />
-      <entry key="H2" value="73.31100322350156" />
-      <entry key="H4" value="109.66124773206771" />
-      <entry key="D1" value="242.2003028814998" />
-      <entry key="W1" value="326.9365246354815" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000251759" />
+      <entry key="S5" value="1.0000656894144573" />
+      <entry key="S10" value="1.010453742015627" />
+      <entry key="S30" value="1.338950194645761" />
+      <entry key="S60" value="1.8525392886822492" />
+      <entry key="M2" value="2.670522450572383" />
+      <entry key="M5" value="4.734136489803689" />
+      <entry key="M10" value="7.068299289891948" />
+      <entry key="M15" value="9.334042994363935" />
+      <entry key="M30" value="17.563334407245332" />
+      <entry key="H1" value="35.33309807601478" />
+      <entry key="H2" value="60.60635104646803" />
+      <entry key="H4" value="84.59302581854347" />
+      <entry key="D1" value="143.8517143714482" />
+      <entry key="W1" value="367.9636496729318" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0019129323643092085" />
-      <entry key="MS500" value="0.3048841599954836" />
-      <entry key="S2" value="1.4077634669972823" />
-      <entry key="S5" value="3.126966576322237" />
-      <entry key="S10" value="5.2874487091897215" />
-      <entry key="S30" value="10.049467959224263" />
-      <entry key="S60" value="13.476180405606815" />
-      <entry key="M2" value="17.825709240610273" />
-      <entry key="M5" value="30.6949206330379" />
-      <entry key="M10" value="49.96878467768609" />
-      <entry key="M15" value="67.2646709600285" />
-      <entry key="M30" value="111.8055396328052" />
-      <entry key="H1" value="178.11183495392925" />
-      <entry key="H2" value="279.21829639124303" />
-      <entry key="H4" value="415.3133083514107" />
-      <entry key="D1" value="912.7034881681777" />
-      <entry key="W1" value="1289.8568172928942" />
+      <entry key="MS100" value="4.357487918040274E-7" />
+      <entry key="MS500" value="0.0534376361182483" />
+      <entry key="S2" value="0.48079706689891283" />
+      <entry key="S5" value="0.7461450286139911" />
+      <entry key="S10" value="0.8789047027804462" />
+      <entry key="S30" value="1.5668097280213389" />
+      <entry key="S60" value="2.600894695165446" />
+      <entry key="M2" value="4.584129476435898" />
+      <entry key="M5" value="12.941684539880685" />
+      <entry key="M10" value="25.644866926558194" />
+      <entry key="M15" value="38.169468387699375" />
+      <entry key="M30" value="77.39112621436665" />
+      <entry key="H1" value="147.41357311087367" />
+      <entry key="H2" value="237.83343110035503" />
+      <entry key="H4" value="322.2037046086173" />
+      <entry key="D1" value="600.0961389727916" />
+      <entry key="W1" value="1559.5254342827486" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -147,6 +135,7 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
       <recent name="$PROJECT_DIR$/app" />
     </key>
   </component>
@@ -167,8 +156,17 @@
       <updated>1795575013478</updated>
       <workItem from="1795592471062" duration="31446000" />
       <workItem from="1796182717661" duration="13106000" />
-      <workItem from="1796867503553" duration="32252000" />
+      <workItem from="1796867503553" duration="53548000" />
     </task>
+    <task id="LOCAL-00001" summary="init and study day1-8">
+      <option name="closed" value="true" />
+      <created>1796978225797</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796978225797</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -184,5 +182,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="init and study day1-8" />
+    <option name="LAST_COMMIT_MESSAGE" value="init and study day1-8" />
   </component>
 </project>
