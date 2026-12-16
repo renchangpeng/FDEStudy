@@ -1,13 +1,21 @@
+import json
+
 from pydantic import ValidationError
 
 from app.clients.deepseek import call_deepseek
+from app.prompts.loader import build_review_prompt
 from app.schemas.review_analysis import ReviewAnalysisResponse
+
 
 def validate_result(json_text: str) -> ReviewAnalysisResponse:
     return ReviewAnalysisResponse.model_validate_json(json_text)
 
 
-def analyze_reviews(prompt: str) -> ReviewAnalysisResponse:
+def analyze_reviews(product_name:str, reviews:list[str]) -> ReviewAnalysisResponse:
+    schema = ReviewAnalysisResponse.model_json_schema()
+    json_text = json.dumps(schema, ensure_ascii=False)
+    prompt = build_review_prompt(product_name, reviews, json_text)
+
     deepseek_result = call_deepseek(prompt)
 
     try:
@@ -15,13 +23,54 @@ def analyze_reviews(prompt: str) -> ReviewAnalysisResponse:
         return result
 
     except ValidationError as e:
-        error_message = str(e)
         # 在这里进行第二次调用
-        prompt += f"""
-                上一次生成的数据未通过校验，请修正以下错误后重新生成：
-
-                {error_message}
-                """
-        deepseek_result = call_deepseek(prompt)
+        retry_prompt = (
+            f"{prompt}\n\n"
+            "上一次生成的数据未通过校验，请修正以下错误后重新生成：\n"
+            f"{e}"
+        )
+        deepseek_result = call_deepseek(retry_prompt)
         result = validate_result(deepseek_result)
         return result
+
+
+def split_reviews(reviews:list[str], batch_size: int) -> list[list[str]]:
+    if batch_size <= 0:
+        raise ValueError('batch_size must be > 0')
+
+    reviews_batch = []
+    result = []
+    for review in reviews:
+        reviews_batch.append(review)
+        if len(reviews_batch) == batch_size:
+            result.append(reviews_batch)
+            reviews_batch = []
+
+    if reviews_batch:
+        result.append(reviews_batch)
+
+    return result
+
+def merge_analysis_results(batch_results: list[dict]) -> dict:
+    total_reviews = 0
+    issue_counts = {}
+    for batch in batch_results:
+        total_reviews += batch['total_reviews']
+        for issue in batch['main_issues']:
+            issue_name = issue['issue']
+            count = issue['count']
+            issue_counts[issue_name] = issue_counts.get(issue_name, 0) + count
+
+    main_issues = []
+    for issue, count in issue_counts.items():
+        percentage = count / total_reviews * 100 if total_reviews > 0 else 0
+        main_issues.append({
+            "issue": issue,
+            "count": count,
+            "percentage": percentage
+        })
+
+    return {
+        "total_reviews": total_reviews,
+        "main_issues": main_issues
+    }
