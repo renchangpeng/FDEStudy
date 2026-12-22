@@ -1,4 +1,4 @@
-from fastapi import APIRouter
+from fastapi import APIRouter, Request, Header
 
 from app.schemas.review_analysis import ReviewAnalysisRequest, ReviewAnalysisResponse
 from app.services import review_analysis
@@ -10,5 +10,14 @@ router = APIRouter(
 
 
 @router.post("/analyze", response_model=ReviewAnalysisResponse)
-def analyze_review(data: ReviewAnalysisRequest):
-    return review_analysis.analyze_reviews(data.product_name,data.reviews)
+def analyze_review(
+        data: ReviewAnalysisRequest,
+        request: Request,
+        x_request_id: str | None = Header(default=None),
+):
+    request_id = request.state.request_id
+    return review_analysis.analyze_reviews(
+        product_name=data.product_name,
+        reviews=data.reviews,
+        request_id=request_id
+    )
