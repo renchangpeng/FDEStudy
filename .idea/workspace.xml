@@ -5,26 +5,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4d06d9fb-147c-43d0-97e9-a86f8b20bb91" name="Changes" comment="study day12-15">
-      <change afterPath="$PROJECT_DIR$/.idea/db-forest-config.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/clients/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/core/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/core/cost.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/core/json_formatter.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/core/logger.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_llm.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_request_id.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" afterDir="false" />
+    <list default="true" id="4d06d9fb-147c-43d0-97e9-a86f8b20bb91" name="Changes" comment="study day16-17">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/api/review_analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/review_analysis.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/clients/deepseek.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/clients/deepseek.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/prompts/loader.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/prompts/loader.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/prompts/review_analysis.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/prompts/review_analysis.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/schemas/review_analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/review_analysis.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/services/review_analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/services/review_analysis.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tests/test_review_analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_review_analysis.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,61 +37,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.8749616271639835E-51" />
-      <entry key="MS500" value="1.4400221191958892E-10" />
-      <entry key="S2" value="0.0066425790526484" />
-      <entry key="S5" value="0.28424302412875035" />
-      <entry key="S10" value="1.122723475129761" />
-      <entry key="S30" value="3.5597511975096148" />
-      <entry key="S60" value="5.3766597865680605" />
-      <entry key="M2" value="7.966130156248257" />
-      <entry key="M5" value="17.041779570110187" />
-      <entry key="M10" value="28.09323719123076" />
-      <entry key="M15" value="34.36667788000936" />
-      <entry key="M30" value="43.12601356706192" />
-      <entry key="H1" value="51.47451332432599" />
-      <entry key="H2" value="69.58424699275032" />
-      <entry key="H4" value="111.42134929614284" />
-      <entry key="D1" value="591.7103539325295" />
-      <entry key="W1" value="1748.0332068579783" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.000000000455136" />
+      <entry key="S10" value="1.000032000645058" />
+      <entry key="S30" value="1.0716029333531576" />
+      <entry key="S60" value="1.6886960803433784" />
+      <entry key="M2" value="4.435696569576699" />
+      <entry key="M5" value="14.031660443164878" />
+      <entry key="M10" value="25.36654829111941" />
+      <entry key="M15" value="32.37529720962567" />
+      <entry key="M30" value="42.597338006418894" />
+      <entry key="H1" value="49.48327435537458" />
+      <entry key="H2" value="53.53281797314951" />
+      <entry key="H4" value="57.649258270275325" />
+      <entry key="D1" value="359.3429237180304" />
+      <entry key="W1" value="1646.6862326130777" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000019496" />
-      <entry key="S2" value="1.0011816348538067" />
-      <entry key="S5" value="1.0674679473484978" />
-      <entry key="S10" value="1.26373753208247" />
-      <entry key="S30" value="1.7975791459037063" />
-      <entry key="S60" value="2.2278023644782925" />
-      <entry key="M2" value="2.840454879986126" />
-      <entry key="M5" value="4.933194895002521" />
-      <entry key="M10" value="7.737846434378183" />
-      <entry key="M15" value="9.428647431794346" />
-      <entry key="M30" value="11.98309257755041" />
-      <entry key="H1" value="14.924185803539757" />
-      <entry key="H2" value="21.252773263275717" />
-      <entry key="H4" value="34.66912605920778" />
-      <entry key="D1" value="169.41029607864155" />
-      <entry key="W1" value="509.83653940607354" />
+      <entry key="MS100" value="2.8368295446825736E-163" />
+      <entry key="MS500" value="3.094330145129099E-33" />
+      <entry key="S2" value="7.458331148935442E-9" />
+      <entry key="S5" value="5.61174272478922E-4" />
+      <entry key="S10" value="0.024142574848777774" />
+      <entry key="S30" value="0.49173191883132505" />
+      <entry key="S60" value="1.5863893051040219" />
+      <entry key="M2" value="3.6713467145739447" />
+      <entry key="M5" value="8.361355031962821" />
+      <entry key="M10" value="13.257071935935164" />
+      <entry key="M15" value="16.138541858260357" />
+      <entry key="M30" value="20.184933196287968" />
+      <entry key="H1" value="22.822179689487434" />
+      <entry key="H2" value="24.34239792220437" />
+      <entry key="H4" value="25.745639093886762" />
+      <entry key="D1" value="111.95253775367175" />
+      <entry key="W1" value="488.82691697980954" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.9500304664558916E-7" />
-      <entry key="MS500" value="0.04549967349203213" />
-      <entry key="S2" value="0.46812237420157204" />
-      <entry key="S5" value="1.0465905743796249" />
-      <entry key="S10" value="2.145574499644556" />
-      <entry key="S30" value="5.15822235697442" />
-      <entry key="S60" value="7.449056461977828" />
-      <entry key="M2" value="10.693845947806572" />
-      <entry key="M5" value="21.89851942391855" />
-      <entry key="M10" value="35.776897923398" />
-      <entry key="M15" value="43.75338463613117" />
-      <entry key="M30" value="55.08404206247632" />
-      <entry key="H1" value="66.38410776503369" />
-      <entry key="H2" value="90.82775912050259" />
-      <entry key="H4" value="146.08374609113903" />
-      <entry key="D1" value="761.1154484495206" />
-      <entry key="W1" value="2257.8675642126905" />
+      <entry key="MS100" value="2.2156229377860384E-4" />
+      <entry key="MS500" value="0.18582287305387687" />
+      <entry key="S2" value="0.6565605657025059" />
+      <entry key="S5" value="0.8454928814746957" />
+      <entry key="S10" value="0.9394513562526865" />
+      <entry key="S30" value="1.5057886832051253" />
+      <entry key="S60" value="3.2069945667129147" />
+      <entry key="M2" value="8.034214255024505" />
+      <entry key="M5" value="22.331652069034615" />
+      <entry key="M10" value="38.57743037292475" />
+      <entry key="M15" value="48.477133828055564" />
+      <entry key="M30" value="62.759816747978185" />
+      <entry key="H1" value="72.29289899991038" />
+      <entry key="H2" value="77.86855550205554" />
+      <entry key="H4" value="83.39135073504366" />
+      <entry key="D1" value="471.29223135976076" />
+      <entry key="W1" value="2135.5110844768337" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -119,7 +107,9 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python tests.Python tests for tests.test_request_id.test_request_id_auto_generate.executor": "Run",
+    "Python tests.Python tests for tests.test_review_analysis.test_build_review_prompt_with_analysis_context.executor": "Run",
     "Python tests.Python tests for tests.test_review_analysis.test_call_deepseek.executor": "Run",
+    "Python tests.Python tests for tests.test_review_analysis.test_mixed_empty_reviews.executor": "Run",
     "Python tests.Python tests for tests.test_review_analysis.test_retry_failed.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -142,7 +132,7 @@
       <recent name="$PROJECT_DIR$/app" />
     </key>
   </component>
-  <component name="RunManager" selected="Python tests.Python tests for tests.test_review_analysis.test_call_deepseek">
+  <component name="RunManager" selected="Python tests.Python tests for tests.test_review_analysis.test_mixed_empty_reviews">
     <configuration name="Python tests for tests.test_request_id.test_request_id_auto_generate" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="fdestudyproject" />
       <option name="ENV_FILES" value="" />
@@ -161,6 +151,24 @@
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
+    <configuration name="Python tests for tests.test_review_analysis.test_build_review_prompt_with_analysis_context" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="fdestudyproject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.test_review_analysis.test_build_review_prompt_with_analysis_context&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
     <configuration name="Python tests for tests.test_review_analysis.test_call_deepseek" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="fdestudyproject" />
       <option name="ENV_FILES" value="" />
@@ -176,6 +184,24 @@
       <option name="RUN_AS_SCRIPT" value="" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
       <option name="_new_target" value="&quot;tests.test_review_analysis.test_call_deepseek&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for tests.test_review_analysis.test_mixed_empty_reviews" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="fdestudyproject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.test_review_analysis.test_mixed_empty_reviews&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
@@ -199,6 +225,8 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_mixed_empty_reviews" />
+        <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_build_review_prompt_with_analysis_context" />
         <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_call_deepseek" />
         <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_retry_failed" />
         <item itemvalue="Python tests.Python tests for tests.test_request_id.test_request_id_auto_generate" />
@@ -224,7 +252,7 @@
       <workItem from="1796182717661" duration="13106000" />
       <workItem from="1796867503553" duration="73047000" />
       <workItem from="1797812965613" duration="1021000" />
-      <workItem from="1797814334717" duration="23922000" />
+      <workItem from="1797814334717" duration="36132000" />
     </task>
     <task id="LOCAL-00001" summary="init and study day1-8">
       <option name="closed" value="true" />
@@ -250,7 +278,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797413129781</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="study day16-17">
+      <option name="closed" value="true" />
+      <created>1797927558880</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1797927558880</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -271,9 +307,10 @@
     <MESSAGE value="init and study day1-8" />
     <MESSAGE value="study day9-11" />
     <MESSAGE value="study day12-15" />
-    <option name="LAST_COMMIT_MESSAGE" value="study day12-15" />
+    <MESSAGE value="study day16-17" />
+    <option name="LAST_COMMIT_MESSAGE" value="study day16-17" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/FDEStudyProject$.coverage" NAME=" Coverage Results" MODIFIED="1797927385807" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/FDEStudyProject$.coverage" NAME=" Coverage Results" MODIFIED="1798011629309" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

@@ -12,10 +12,15 @@ def validate_result(json_text: str) -> ReviewAnalysisResponse:
     return ReviewAnalysisResponse.model_validate_json(json_text)
 
 
-def analyze_reviews(product_name:str, reviews:list[str], request_id:str) -> ReviewAnalysisResponse:
+def analyze_reviews(
+        product_name:str,
+        reviews:list[str],
+        request_id:str,
+        analysis_context: str = "全面分析评论中出现的问题，不预设固定分类。"
+) -> ReviewAnalysisResponse:
     schema = ReviewAnalysisResponse.model_json_schema()
     json_text = json.dumps(schema, ensure_ascii=False)
-    prompt = build_review_prompt(product_name, reviews, json_text)
+    prompt = build_review_prompt(product_name, reviews, json_text, analysis_context)
 
     llm_result = call_deepseek(prompt,request_id)
     total_prompt_tokens = llm_result.prompt_tokens

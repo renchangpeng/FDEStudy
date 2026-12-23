@@ -39,5 +39,8 @@
 
 商品名称：{product_name}
 
+本次分析重点：
+{analysis_context}
+
 商品评论：
 {reviews}

@@ -6,7 +6,7 @@ import pytest
 from openai import APITimeoutError, AuthenticationError, RateLimitError, InternalServerError
 from pydantic import ValidationError
 
-from app.schemas.review_analysis import ReviewAnalysisResponse
+from app.schemas.review_analysis import ReviewAnalysisResponse, ReviewAnalysisRequest
 from app.services.review_analysis import analyze_reviews
 from app.clients.deepseek import call_deepseek, RETRY_DELAY
 from app.clients.deepseek import LLMCallResult
@@ -247,3 +247,63 @@ def test_internal_failure():
             assert mock_sleep.call_count == 1
             # 验证等待时间为 RETRY_DELAY
             mock_sleep.assert_called_once_with(RETRY_DELAY)
+
+def test_build_review_prompt_with_analysis_context():
+    from app.prompts.loader import build_review_prompt
+
+    analysis_context = "重点分析耳机的续航、音质和佩戴舒适度"
+
+    prompt = build_review_prompt(
+        product_name="无线耳机",
+        reviews=["电池不耐用", "音质很好"],
+        review_analysis_response_json="{}",
+        analysis_context=analysis_context
+    )
+
+    assert "无线耳机" in prompt
+    assert "电池不耐用" in prompt
+    assert "音质很好" in prompt
+    assert analysis_context in prompt
+
+def test_empty_reviews():
+    """测试评论全部为空"""
+    with pytest.raises(ValidationError, match="商品评论内容不能为空"):
+        ReviewAnalysisRequest(
+            product_name="无线耳机",
+            reviews=["", "   ", ""]
+        )
+
+def test_empty_product_name():
+    """测试商品名称为空"""
+    with pytest.raises(ValidationError, match="商品名称不能为空"):
+        ReviewAnalysisRequest(
+            product_name="   ",
+            reviews=["续航时间太短"]
+        )
+
+def test_missing_reviews():
+    """测试缺少 reviews 字段"""
+    with pytest.raises(ValidationError):
+        ReviewAnalysisRequest(
+            product_name="无线耳机"
+        )
+
+def test_mixed_empty_reviews():
+    result = ReviewAnalysisRequest(
+        product_name="无线蓝牙耳机",
+        reviews=[
+            "",
+            "这款耳机续航时间太短",
+            "   ",
+            "音质非常清晰",
+            "连接很不稳定"
+        ]
+    )
+
+    assert result.reviews == [
+        "这款耳机续航时间太短",
+        "音质非常清晰",
+        "连接很不稳定"
+    ]
+
+    assert len(result.reviews) == 3

@@ -12,12 +12,12 @@ router = APIRouter(
 @router.post("/analyze", response_model=ReviewAnalysisResponse)
 def analyze_review(
         data: ReviewAnalysisRequest,
-        request: Request,
-        x_request_id: str | None = Header(default=None),
+        request: Request
 ):
     request_id = request.state.request_id
     return review_analysis.analyze_reviews(
         product_name=data.product_name,
         reviews=data.reviews,
-        request_id=request_id
+        request_id=request_id,
+        analysis_context=data.analysis_context
     )

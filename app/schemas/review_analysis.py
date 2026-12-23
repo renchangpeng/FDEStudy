@@ -12,6 +12,7 @@ class ReviewIssue(BaseModel):
 class ReviewAnalysisRequest(BaseModel):
     product_name: str = Field(description="商品名称")
     reviews: list[str] = Field(min_length=1,description="商品评论列表")
+    analysis_context: str = "全面分析评论中出现的问题，不预设固定分类。"
     @field_validator("product_name")
     @classmethod
     def product_name_validator(cls, value) -> str:
@@ -31,6 +32,13 @@ class ReviewAnalysisRequest(BaseModel):
         if not reviews:
             raise ValueError("商品评论内容不能为空")
         return reviews
+    @field_validator("analysis_context")
+    @classmethod
+    def analysis_context_validator(cls, value) -> str:
+        value = value.strip()
+        if not value:
+            raise ValueError("分析内容不能为空")
+        return value
 
 class ReviewAnalysisResponse(BaseModel):
     total_reviews: int = Field(ge=0,description="评论总数")
