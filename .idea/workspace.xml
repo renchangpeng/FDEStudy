@@ -5,7 +5,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4d06d9fb-147c-43d0-97e9-a86f8b20bb91" name="Changes" comment="study day16-17">
+    <list default="true" id="4d06d9fb-147c-43d0-97e9-a86f8b20bb91" name="Changes" comment="study day18-19">
+      <change afterPath="$PROJECT_DIR$/app/prompts/versions/review_analysis_v2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/count_ground_truth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/datasets/bluetooth_earphone_reviews.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/datasets/ground_truth.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/datasets/model_output.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/datasets/model_output_v2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/issue_mapping.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_prompt_loader.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/api/review_analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/review_analysis.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/prompts/loader.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/prompts/loader.py" afterDir="false" />
@@ -38,60 +47,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.000000000455136" />
-      <entry key="S10" value="1.000032000645058" />
-      <entry key="S30" value="1.0716029333531576" />
-      <entry key="S60" value="1.6886960803433784" />
-      <entry key="M2" value="4.435696569576699" />
-      <entry key="M5" value="14.031660443164878" />
-      <entry key="M10" value="25.36654829111941" />
-      <entry key="M15" value="32.37529720962567" />
-      <entry key="M30" value="42.597338006418894" />
-      <entry key="H1" value="49.48327435537458" />
-      <entry key="H2" value="53.53281797314951" />
-      <entry key="H4" value="57.649258270275325" />
-      <entry key="D1" value="359.3429237180304" />
-      <entry key="W1" value="1646.6862326130777" />
+      <entry key="MS500" value="1.000261485065949" />
+      <entry key="S2" value="1.2607290928626407" />
+      <entry key="S5" value="2.204423026489175" />
+      <entry key="S10" value="3.3241577532166278" />
+      <entry key="S30" value="7.485050857912295" />
+      <entry key="S60" value="11.528581743134671" />
+      <entry key="M2" value="15.755198141611222" />
+      <entry key="M5" value="24.89146639009133" />
+      <entry key="M10" value="37.844805054247594" />
+      <entry key="M15" value="47.528762752538576" />
+      <entry key="M30" value="64.25432603935404" />
+      <entry key="H1" value="77.42498014929828" />
+      <entry key="H2" value="86.18327976885048" />
+      <entry key="H4" value="99.33822334852692" />
+      <entry key="D1" value="340.9076358114257" />
+      <entry key="W1" value="1705.2880151022282" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.8368295446825736E-163" />
-      <entry key="MS500" value="3.094330145129099E-33" />
-      <entry key="S2" value="7.458331148935442E-9" />
-      <entry key="S5" value="5.61174272478922E-4" />
-      <entry key="S10" value="0.024142574848777774" />
-      <entry key="S30" value="0.49173191883132505" />
-      <entry key="S60" value="1.5863893051040219" />
-      <entry key="M2" value="3.6713467145739447" />
-      <entry key="M5" value="8.361355031962821" />
-      <entry key="M10" value="13.257071935935164" />
-      <entry key="M15" value="16.138541858260357" />
-      <entry key="M30" value="20.184933196287968" />
-      <entry key="H1" value="22.822179689487434" />
-      <entry key="H2" value="24.34239792220437" />
-      <entry key="H4" value="25.745639093886762" />
-      <entry key="D1" value="111.95253775367175" />
-      <entry key="W1" value="488.82691697980954" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.1308237739760576E-307" />
+      <entry key="S2" value="3.0544917804704838E-77" />
+      <entry key="S5" value="5.039434939494975E-31" />
+      <entry key="S10" value="1.4062034951672835E-15" />
+      <entry key="S30" value="3.420904203551329E-5" />
+      <entry key="S60" value="0.015913142631190896" />
+      <entry key="M2" value="0.38298639938601864" />
+      <entry key="M5" value="3.1083896702025626" />
+      <entry key="M10" value="7.40693947384416" />
+      <entry key="M15" value="10.6024666027883" />
+      <entry key="M30" value="16.31271591248201" />
+      <entry key="H1" value="21.030567670656314" />
+      <entry key="H2" value="24.237038343920297" />
+      <entry key="H4" value="28.106053453697175" />
+      <entry key="D1" value="93.84722006924005" />
+      <entry key="W1" value="491.8637294903572" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.2156229377860384E-4" />
-      <entry key="MS500" value="0.18582287305387687" />
-      <entry key="S2" value="0.6565605657025059" />
-      <entry key="S5" value="0.8454928814746957" />
-      <entry key="S10" value="0.9394513562526865" />
-      <entry key="S30" value="1.5057886832051253" />
-      <entry key="S60" value="3.2069945667129147" />
-      <entry key="M2" value="8.034214255024505" />
-      <entry key="M5" value="22.331652069034615" />
-      <entry key="M10" value="38.57743037292475" />
-      <entry key="M15" value="48.477133828055564" />
-      <entry key="M30" value="62.759816747978185" />
-      <entry key="H1" value="72.29289899991038" />
-      <entry key="H2" value="77.86855550205554" />
-      <entry key="H4" value="83.39135073504366" />
-      <entry key="D1" value="471.29223135976076" />
-      <entry key="W1" value="2135.5110844768337" />
+      <entry key="MS100" value="0.9265880618903709" />
+      <entry key="MS500" value="0.9850076981856115" />
+      <entry key="S2" value="1.2017868053726564" />
+      <entry key="S5" value="2.0831657996145476" />
+      <entry key="S10" value="3.1939603047904552" />
+      <entry key="S30" value="7.352462621985333" />
+      <entry key="S60" value="11.439140610688899" />
+      <entry key="M2" value="16.065205660459537" />
+      <entry key="M5" value="27.9513718032093" />
+      <entry key="M10" value="45.214614001841696" />
+      <entry key="M15" value="58.100348958201195" />
+      <entry key="M30" value="80.54637371908021" />
+      <entry key="H1" value="98.44314597782802" />
+      <entry key="H2" value="110.41341700602375" />
+      <entry key="H4" value="127.44021056380228" />
+      <entry key="D1" value="434.7521130894092" />
+      <entry key="W1" value="2197.1496530452455" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -107,9 +116,13 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python tests.Python tests for tests.test_request_id.test_request_id_auto_generate.executor": "Run",
+    "Python tests.Python tests for tests.test_review_analysis.test_analyze_reviews_with_v2_prompt.executor": "Run",
     "Python tests.Python tests for tests.test_review_analysis.test_build_review_prompt_with_analysis_context.executor": "Run",
     "Python tests.Python tests for tests.test_review_analysis.test_call_deepseek.executor": "Run",
     "Python tests.Python tests for tests.test_review_analysis.test_mixed_empty_reviews.executor": "Run",
+    "Python tests.Python tests for tests.test_review_analysis.test_prompt_version_default.executor": "Run",
+    "Python tests.Python tests for tests.test_review_analysis.test_prompt_version_invalid.executor": "Run",
+    "Python tests.Python tests for tests.test_review_analysis.test_prompt_version_v2.executor": "Run",
     "Python tests.Python tests for tests.test_review_analysis.test_retry_failed.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -132,8 +145,8 @@
       <recent name="$PROJECT_DIR$/app" />
     </key>
   </component>
-  <component name="RunManager" selected="Python tests.Python tests for tests.test_review_analysis.test_mixed_empty_reviews">
-    <configuration name="Python tests for tests.test_request_id.test_request_id_auto_generate" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python tests.Python tests for tests.test_review_analysis.test_analyze_reviews_default_prompt_version">
+    <configuration name="Python tests for tests.test_review_analysis.test_analyze_reviews_default_prompt_version" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="fdestudyproject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -147,11 +160,11 @@
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test_request_id.test_request_id_auto_generate&quot;" />
+      <option name="_new_target" value="&quot;tests.test_review_analysis.test_analyze_reviews_default_prompt_version&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for tests.test_review_analysis.test_build_review_prompt_with_analysis_context" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="Python tests for tests.test_review_analysis.test_analyze_reviews_with_v2_prompt" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="fdestudyproject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -165,11 +178,11 @@
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test_review_analysis.test_build_review_prompt_with_analysis_context&quot;" />
+      <option name="_new_target" value="&quot;tests.test_review_analysis.test_analyze_reviews_with_v2_prompt&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for tests.test_review_analysis.test_call_deepseek" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="Python tests for tests.test_review_analysis.test_prompt_version_default" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="fdestudyproject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -183,11 +196,11 @@
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test_review_analysis.test_call_deepseek&quot;" />
+      <option name="_new_target" value="&quot;tests.test_review_analysis.test_prompt_version_default&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for tests.test_review_analysis.test_mixed_empty_reviews" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="Python tests for tests.test_review_analysis.test_prompt_version_invalid" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="fdestudyproject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -201,11 +214,11 @@
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test_review_analysis.test_mixed_empty_reviews&quot;" />
+      <option name="_new_target" value="&quot;tests.test_review_analysis.test_prompt_version_invalid&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for tests.test_review_analysis.test_retry_failed" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="Python tests for tests.test_review_analysis.test_prompt_version_v2" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="fdestudyproject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -219,17 +232,17 @@
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test_review_analysis.test_retry_failed&quot;" />
+      <option name="_new_target" value="&quot;tests.test_review_analysis.test_prompt_version_v2&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_mixed_empty_reviews" />
-        <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_build_review_prompt_with_analysis_context" />
-        <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_call_deepseek" />
-        <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_retry_failed" />
-        <item itemvalue="Python tests.Python tests for tests.test_request_id.test_request_id_auto_generate" />
+        <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_analyze_reviews_default_prompt_version" />
+        <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_analyze_reviews_with_v2_prompt" />
+        <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_prompt_version_invalid" />
+        <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_prompt_version_v2" />
+        <item itemvalue="Python tests.Python tests for tests.test_review_analysis.test_prompt_version_default" />
       </list>
     </recent_temporary>
   </component>
@@ -252,7 +265,7 @@
       <workItem from="1796182717661" duration="13106000" />
       <workItem from="1796867503553" duration="73047000" />
       <workItem from="1797812965613" duration="1021000" />
-      <workItem from="1797814334717" duration="36132000" />
+      <workItem from="1797814334717" duration="64588000" />
     </task>
     <task id="LOCAL-00001" summary="init and study day1-8">
       <option name="closed" value="true" />
@@ -286,7 +299,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797927558880</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="study day18-19">
+      <option name="closed" value="true" />
+      <created>1798013070276</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1798013070276</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -308,9 +329,10 @@
     <MESSAGE value="study day9-11" />
     <MESSAGE value="study day12-15" />
     <MESSAGE value="study day16-17" />
-    <option name="LAST_COMMIT_MESSAGE" value="study day16-17" />
+    <MESSAGE value="study day18-19" />
+    <option name="LAST_COMMIT_MESSAGE" value="study day18-19" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/FDEStudyProject$.coverage" NAME=" Coverage Results" MODIFIED="1798011629309" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/FDEStudyProject$.coverage" NAME=" Coverage Results" MODIFIED="1798168316332" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

@@ -13,6 +13,10 @@ class ReviewAnalysisRequest(BaseModel):
     product_name: str = Field(description="商品名称")
     reviews: list[str] = Field(min_length=1,description="商品评论列表")
     analysis_context: str = "全面分析评论中出现的问题，不预设固定分类。"
+    prompt_version: str = Field(
+        default="current",
+        description="Prompt版本，可选 current 或 v2"
+    )
     @field_validator("product_name")
     @classmethod
     def product_name_validator(cls, value) -> str:
@@ -38,6 +42,17 @@ class ReviewAnalysisRequest(BaseModel):
         value = value.strip()
         if not value:
             raise ValueError("分析内容不能为空")
+        return value
+
+    @field_validator("prompt_version")
+    @classmethod
+    def validate_prompt_version(cls, value: str) -> str:
+        value = value.strip()
+        allowed_versions = {"current", "v2"}
+
+        if value not in allowed_versions:
+            raise ValueError("不支持的Prompt版本")
+
         return value
 
 class ReviewAnalysisResponse(BaseModel):

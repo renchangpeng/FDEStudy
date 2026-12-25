@@ -1,0 +1,143 @@
+{
+  "total_reviews": 30,
+  "main_issues": [
+    {
+      "issue": "蓝牙连接不稳定/断连",
+      "count": 2,
+      "percentage": 6.67,
+      "evidence": [
+        "蓝牙连接经常断开，走远一点就没声音。",
+        "耳机有时候会自动断开连接，需要重新配对。"
+      ]
+    },
+    {
+      "issue": "通话/麦克风问题",
+      "count": 2,
+      "percentage": 6.67,
+      "evidence": [
+        "通话时对方总说听不清楚，麦克风效果不好。",
+        "耳机续航不错，但是通话时麦克风声音很小。"
+      ]
+    },
+    {
+      "issue": "续航不足",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "耳机续航太差了，充满电听歌只能用两个小时。"
+      ]
+    },
+    {
+      "issue": "佩戴舒适度/耳塞设计问题",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "戴了半个小时耳朵就疼，耳塞设计不太合理。"
+      ]
+    },
+    {
+      "issue": "充电速度慢",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "充电速度太慢了，充满需要很长时间。"
+      ]
+    },
+    {
+      "issue": "佩戴稳固性差/容易掉落",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "耳机戴着容易掉，跑步时根本不敢用。"
+      ]
+    },
+    {
+      "issue": "降噪效果不佳",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "降噪效果一般，地铁里面还是很吵。"
+      ]
+    },
+    {
+      "issue": "音量偏小",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "音量开到最大还是觉得声音偏小。"
+      ]
+    },
+    {
+      "issue": "硬件故障",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "用了三天，右耳就没有声音了。"
+      ]
+    },
+    {
+      "issue": "充电盒体积大/不便携",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "充电盒太大了，放在口袋里不方便。"
+      ]
+    },
+    {
+      "issue": "音画不同步/延迟",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "看视频时声音和画面不同步，有明显延迟。"
+      ]
+    },
+    {
+      "issue": "声道不平衡",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "左耳声音比右耳小很多，听起来不平衡。"
+      ]
+    },
+    {
+      "issue": "外壳易沾指纹/不耐脏",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "耳机外壳容易沾指纹，看起来不耐脏。"
+      ]
+    },
+    {
+      "issue": "充电盒电量显示不准确",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "充电盒电量显示不准确，经常突然没电。"
+      ]
+    },
+    {
+      "issue": "音质问题",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "音质一般，高音有点刺耳。"
+      ]
+    },
+    {
+      "issue": "说明书不清晰",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "说明书写得不清楚，第一次使用研究了很久。"
+      ]
+    },
+    {
+      "issue": "耳机发热",
+      "count": 1,
+      "percentage": 3.33,
+      "evidence": [
+        "用了一个星期，耳机发热比较明显。"
+      ]
+    }
+  ]
+}

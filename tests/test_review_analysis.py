@@ -115,6 +115,49 @@ def test_retry_failed():
 
         assert mock_call.call_count == 2
 
+def test_analyze_reviews_with_v2_prompt():
+    with patch(
+        "app.services.review_analysis.call_deepseek",
+        return_value=mock_llm_result(valid_json),
+    ), patch(
+        "app.services.review_analysis.build_review_prompt",
+        return_value="测试Prompt"
+    ) as mock_build_prompt:
+        result = analyze_reviews(
+            product_name=reviews_data.get("product_name"),
+            reviews=reviews_data.get("reviews"),
+            request_id="test-request-v2",
+            prompt_version="v2"
+        )
+
+        assert result.total_reviews == 2
+
+        mock_build_prompt.assert_called_once()
+
+        assert mock_build_prompt.call_args.kwargs["prompt_version"] == "v2"
+
+
+def test_analyze_reviews_default_prompt_version():
+    with patch(
+        "app.services.review_analysis.call_deepseek",
+        return_value=mock_llm_result(valid_json)
+    ), patch(
+        "app.services.review_analysis.build_review_prompt",
+        return_value="测试Prompt"
+    ) as mock_build_prompt:
+
+        result = analyze_reviews(
+            product_name=reviews_data.get("product_name"),
+            reviews=reviews_data.get("reviews"),
+            request_id="test-request-current"
+        )
+
+        assert result.total_reviews == 2
+
+        mock_build_prompt.assert_called_once()
+
+        assert mock_build_prompt.call_args.kwargs["prompt_version"] == "current"
+
 
 mock_response = Mock()
 mock_message = Mock()
@@ -307,3 +350,30 @@ def test_mixed_empty_reviews():
     ]
 
     assert len(result.reviews) == 3
+
+
+
+def test_prompt_version_default():
+    request = ReviewAnalysisRequest(
+        product_name="无线蓝牙耳机",
+        reviews=["续航太短"]
+    )
+
+    assert request.prompt_version == "current"
+
+def test_prompt_version_v2():
+    request = ReviewAnalysisRequest(
+        product_name="无线蓝牙耳机",
+        reviews=["续航太短"],
+        prompt_version="v2"
+    )
+
+    assert request.prompt_version == "v2"
+
+def test_prompt_version_invalid():
+    with pytest.raises(ValidationError):
+        ReviewAnalysisRequest(
+            product_name="无线蓝牙耳机",
+            reviews=["续航太短"],
+            prompt_version="v999"
+        )

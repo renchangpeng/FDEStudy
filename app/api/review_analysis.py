@@ -19,5 +19,6 @@ def analyze_review(
         product_name=data.product_name,
         reviews=data.reviews,
         request_id=request_id,
-        analysis_context=data.analysis_context
+        analysis_context=data.analysis_context,
+        prompt_version=data.prompt_version,
     )
