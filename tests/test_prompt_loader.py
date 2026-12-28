@@ -39,3 +39,10 @@ def test_build_review_prompt_with_v2():
     assert "无线蓝牙耳机" in prompt
     assert "耳机续航时间太短" in prompt
     assert "重点分析续航问题" in prompt
+
+
+def test_load_v1_prompt():
+    prompt = load_prompt_template("v1")
+
+    assert prompt
+    assert "电商评论分析助手" in prompt

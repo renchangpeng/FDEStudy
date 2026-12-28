@@ -377,3 +377,13 @@ def test_prompt_version_invalid():
             reviews=["续航太短"],
             prompt_version="v999"
         )
+
+
+def test_prompt_version_v1():
+    request = ReviewAnalysisRequest(
+        product_name="无线蓝牙耳机",
+        reviews=["续航太短"],
+        prompt_version="v1"
+    )
+
+    assert request.prompt_version == "v1"

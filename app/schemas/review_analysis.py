@@ -15,7 +15,7 @@ class ReviewAnalysisRequest(BaseModel):
     analysis_context: str = "全面分析评论中出现的问题，不预设固定分类。"
     prompt_version: str = Field(
         default="current",
-        description="Prompt版本，可选 current 或 v2"
+        description="Prompt版本，可选 current、v1 或 v2"
     )
     @field_validator("product_name")
     @classmethod
@@ -48,7 +48,7 @@ class ReviewAnalysisRequest(BaseModel):
     @classmethod
     def validate_prompt_version(cls, value: str) -> str:
         value = value.strip()
-        allowed_versions = {"current", "v2"}
+        allowed_versions = {"current", "v1", "v2"}
 
         if value not in allowed_versions:
             raise ValueError("不支持的Prompt版本")

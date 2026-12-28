@@ -5,6 +5,7 @@ PROMPT_DIR = Path(__file__).parent
 def load_prompt_template(version: str = "current") -> str:
     prompt_versions = {
         "current": PROMPT_DIR / "review_analysis.txt",
+        "v1": PROMPT_DIR / "versions" / "review_analysis_v1.txt",
         "v2": PROMPT_DIR / "versions" / "review_analysis_v2.txt"
     }
 
