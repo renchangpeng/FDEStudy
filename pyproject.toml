@@ -12,6 +12,8 @@ dependencies = [
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.3",
     "pytest>=9.2.0",
+    "scikit-learn>=1.10.0",
+    "sentence-transformers>=6.3.0",
     "sqlalchemy>=2.1.9",
     "sqlmodel>=0.0.50",
 ]
